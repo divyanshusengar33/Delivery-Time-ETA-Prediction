@@ -113,7 +113,7 @@ The main objective is to use machine learning to estimate delivery time and demo
 
 ## 👨‍💻 Author
 
-**Your Name**
+Divyanshu Sengar
 
 Machine Learning | Python | FastAPI | React.js
 
