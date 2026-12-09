@@ -55,13 +55,16 @@ The application provides an interactive dashboard where users can enter delivery
 | Root Mean Squared Error (RMSE) | 22.18 min |
 
 ## 📸 Application Screenshots
+## 📸 Application Screenshots
 
-Add your application screenshots here:
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
 
-- Dashboard Overview
-- ETA Prediction Form
-- Prediction Result
-- Prediction History
+### ETA Prediction Result
+![Prediction Result](screenshots/prediction-result.png)
+
+### Prediction History
+![Prediction History](screenshots/prediction-history.png)
 
 ## ⚙️ Project Structure
 
